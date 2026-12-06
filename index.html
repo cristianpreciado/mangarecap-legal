@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MangaRecap Studio</title>
+  <meta name="description" content="MangaRecap Studio: producción de vídeos narrativos, clips con IA, Shorts verticales y publicación en YouTube y TikTok." />
+  <link rel="icon" href="./icon.png" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0914;
+      --panel: #12101f;
+      --line: #2a2540;
+      --text: #e9e7f2;
+      --muted: #9b97ad;
+      --accent: #a78bfa;
+      --cyan: #67e8f9;
+      --orange: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 520px at 10% -10%, rgba(124, 58, 237, .24), transparent 65%),
+        radial-gradient(700px 420px at 100% 0%, rgba(34, 211, 238, .11), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    main { max-width: 980px; margin: 0 auto; padding: 56px 22px 80px; }
+    .hero { display: grid; gap: 26px; grid-template-columns: 1.2fr .8fr; align-items: center; }
+    @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+    .icon { width: min(260px, 60vw); border-radius: 32px; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 16px var(--orange); }
+    h1 { margin: 12px 0 8px; font-size: clamp(36px, 6vw, 64px); line-height: 1.02; letter-spacing: -.04em; }
+    h1 span { color: var(--accent); }
+    .lead { margin: 0; max-width: 620px; color: #cfcbdd; font-size: 16px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border-radius: 12px; padding: 11px 16px; font-size: 12px; font-weight: 700;
+      border: 1px solid var(--line); color: var(--text); background: rgba(255,255,255,.03);
+    }
+    .btn.primary { background: linear-gradient(135deg, #7c3aed, #22d3ee); border: 0; color: #fff; }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(3, 1fr); margin-top: 46px; }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+    .card { border: 1px solid var(--line); background: rgba(255,255,255,.025); border-radius: 18px; padding: 18px; }
+    .card h2 { margin: 0 0 6px; font-size: 14px; }
+    .card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .note { margin-top: 34px; border: 1px solid rgba(245, 158, 11, .2); background: rgba(245, 158, 11, .06); border-radius: 14px; padding: 14px 16px; color: #fde68a; font-size: 12px; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; display: flex; gap: 16px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="brand"><span class="dot"></span> MangaRecap Studio</div>
+        <h1>Historias que se ven.<br /><span>Recaps que se recuerdan.</span></h1>
+        <p class="lead">
+          Estudio de producción para crear guiones, escenas, imágenes, narración,
+          subtítulos, clips con IA y Shorts verticales; y publicarlos en tus cuentas de
+          YouTube y TikTok.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="./terms.html">Términos del Servicio</a>
+          <a class="btn" href="./privacy.html">Política de Privacidad</a>
+        </div>
+      </div>
+      <img class="icon" src="./icon.png" alt="Icono de MangaRecap Studio" />
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Producción completa</h2>
+        <p>Proyectos, historias, escenas, personajes, imágenes, voz, subtítulos y render 1080p.</p>
+      </div>
+      <div class="card">
+        <h2>Vídeo con IA</h2>
+        <p>Clips desde imagen o texto, render híbrido y modelos QwenCloud seleccionables.</p>
+      </div>
+      <div class="card">
+        <h2>Publicación</h2>
+        <p>Shorts 9:16, capítulos de YouTube, programación y publicación directa en TikTok.</p>
+      </div>
+    </section>
+
+    <div class="note">
+      MangaRecap Studio es una herramienta de creación. El usuario es responsable del
+      contenido que produce y publica, y debe contar con los derechos necesarios.
+    </div>
+
+    <footer>
+      <span>© 2026 MangaRecap Studio</span>
+      <a href="./terms.html">Términos</a>
+      <a href="./privacy.html">Privacidad</a>
+      <a href="https://github.com/cristianpreciado">Contacto</a>
+    </footer>
+  </main>
+</body>
+</html>
